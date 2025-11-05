@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+trends.db
+
+# Generated video files
+*.mp4
+
+# Generated assets
+assets/
+
+# Environment variables
+.env
